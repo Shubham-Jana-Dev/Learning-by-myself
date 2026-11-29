@@ -5,7 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="09f5e35d-99b5-41d2-9381-d0f00e775800" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Learning-DSA/SortingAlgorithms/QuickSortAlgorithm.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -19,60 +18,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000037380241" />
-      <entry key="S60" value="1.0001909171421581" />
-      <entry key="M2" value="1.043594177087898" />
-      <entry key="M5" value="2.1753700054271237" />
-      <entry key="M10" value="4.813845082334813" />
-      <entry key="M15" value="6.83750667836081" />
-      <entry key="M30" value="10.189143422173727" />
-      <entry key="H1" value="12.68133100658117" />
-      <entry key="H2" value="14.219606173478525" />
-      <entry key="H4" value="15.076949886601298" />
-      <entry key="D1" value="15.841355786909082" />
-      <entry key="W1" value="15.977215659689929" />
+      <entry key="MS500" value="1.0000747302265673" />
+      <entry key="S2" value="1.1001598884243984" />
+      <entry key="S5" value="1.526955005604015" />
+      <entry key="S10" value="2.0581768565289895" />
+      <entry key="S30" value="4.268383686017577" />
+      <entry key="S60" value="11.521112670783607" />
+      <entry key="M2" value="35.857240626737884" />
+      <entry key="M5" value="92.49054048625939" />
+      <entry key="M10" value="138.84317659692786" />
+      <entry key="M15" value="166.43467068956267" />
+      <entry key="M30" value="211.7794890377314" />
+      <entry key="H1" value="247.9477426701382" />
+      <entry key="H2" value="271.7828099312971" />
+      <entry key="H4" value="285.62566341284474" />
+      <entry key="D1" value="298.32214886896196" />
+      <entry key="W1" value="300.6144940888473" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.1031038130810613E-6" />
-      <entry key="MS500" value="0.06434625521462481" />
-      <entry key="S2" value="0.5036522973691474" />
-      <entry key="S5" value="0.7600677886665078" />
-      <entry key="S10" value="0.8718186673078914" />
-      <entry key="S30" value="0.9553050102675905" />
-      <entry key="S60" value="0.977472128186602" />
-      <entry key="M2" value="1.0036104044429712" />
-      <entry key="M5" value="1.3553680039711176" />
-      <entry key="M10" value="2.036757645812717" />
-      <entry key="M15" value="2.4779966032533753" />
-      <entry key="M30" value="3.106006957154202" />
-      <entry key="H1" value="3.5136349837139704" />
-      <entry key="H2" value="3.746086775783873" />
-      <entry key="H4" value="3.8702408542905036" />
-      <entry key="D1" value="3.977973625117587" />
-      <entry key="W1" value="3.9968434413630716" />
+      <entry key="MS100" value="5.2782648793715896E-166" />
+      <entry key="MS500" value="8.800315374656017E-34" />
+      <entry key="S2" value="5.44833271495845E-9" />
+      <entry key="S5" value="5.146230795429826E-4" />
+      <entry key="S10" value="0.026733027475326833" />
+      <entry key="S30" value="0.5059444966675635" />
+      <entry key="S60" value="1.4064870876291116" />
+      <entry key="M2" value="2.825707166516673" />
+      <entry key="M5" value="4.894287868595301" />
+      <entry key="M10" value="6.816617968750059" />
+      <entry key="M15" value="8.421128590375577" />
+      <entry key="M30" value="11.79214723059998" />
+      <entry key="H1" value="14.940439231285179" />
+      <entry key="H2" value="17.16265469884116" />
+      <entry key="H4" value="18.493520819588703" />
+      <entry key="D1" value="19.735662063277353" />
+      <entry key="W1" value="19.961897860040125" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9265880619510504" />
-      <entry key="MS500" value="0.9939156054439462" />
-      <entry key="S2" value="1.3046217405854283" />
-      <entry key="S5" value="1.6231608948142917" />
-      <entry key="S10" value="1.7896077778431432" />
-      <entry key="S30" value="1.924323708755478" />
-      <entry key="S60" value="1.961683359903956" />
-      <entry key="M2" value="2.0385482410915707" />
-      <entry key="M5" value="3.5220509392123893" />
-      <entry key="M10" value="6.8408973222324345" />
-      <entry key="M15" value="9.306594972028897" />
-      <entry key="M30" value="13.288870251140837" />
-      <entry key="H1" value="16.191202854463857" />
-      <entry key="H2" value="17.963628098773" />
-      <entry key="H4" value="18.946108510728074" />
-      <entry key="D1" value="19.819141755507218" />
-      <entry key="W1" value="19.974032109570498" />
+      <entry key="MS100" value="1.7085560929176983E-17" />
+      <entry key="MS500" value="4.4332013598180755E-4" />
+      <entry key="S2" value="0.1675277097491815" />
+      <entry key="S5" value="0.748765796006064" />
+      <entry key="S10" value="1.479960674397284" />
+      <entry key="S30" value="4.387563844620299" />
+      <entry key="S60" value="12.63445055009247" />
+      <entry key="M2" value="38.47290242196425" />
+      <entry key="M5" value="97.26229995689916" />
+      <entry key="M10" value="145.57243191050313" />
+      <entry key="M15" value="174.78147980331775" />
+      <entry key="M30" value="223.5178567026722" />
+      <entry key="H1" value="262.85379547373157" />
+      <entry key="H2" value="288.92568501914025" />
+      <entry key="H4" value="304.10852925028996" />
+      <entry key="D1" value="318.0559169705765" />
+      <entry key="W1" value="320.5761183214525" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -80,33 +79,38 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3H3HSBJ0zGuR4r6MFc2J6yS1JaO" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.MainRunFile.executor": "Run",
-    "Application.QuickSortAlgorithm.executor": "Run",
-    "Application.Wrapperlnternals.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/shubhamjana/Learning-by-myself",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.MainRunFile.executor&quot;: &quot;Run&quot;,
+    &quot;Application.QuickSortAlgorithm.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Wrapperlnternals.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/shubhamjana/Learning-by-myself&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Application.QuickSortAlgorithm">
     <configuration name="MainRunFile" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Access_Modifier.MainRunFile" />
