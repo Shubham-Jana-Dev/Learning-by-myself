@@ -10,7 +10,7 @@ while i < len(t):
         print("not found")
     i+=1
 '''
-# print the Following elements of the list using for loop.
+# print the Following elements of the list using for loop (flow control).
 '''
 my_list = [1,4,9,16,25,36,49,64,81,100]
 for i in my_list:
